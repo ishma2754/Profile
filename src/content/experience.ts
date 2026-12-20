@@ -19,6 +19,16 @@ export const experience = {
     "Web and mobile products across a wallet, two marketplaces, tyre traceability, gold tokenisation, and battery passports.",
   projects: [
     {
+      title: "Trace-App",
+      overview: "Map-based field workflows for industrial tyre traceability.",
+      stack: ["React Native", "MMKV"],
+      points: [
+        "Built map-based field workflows using polygon-area and point-in-polygon calculations for industrial operations.",
+        "Implemented offline-first GIS storage with MMKV and E6-encoded coordinates, reducing polygon storage by up to 60%.",
+        "Contributed to QR printing, scanning, and compound mapping that handles 40,000+ QR prints and scans daily and cut manual logging by about 30%.",
+      ],
+    },
+    {
       title: "Q2Q Wallet, Marketplace & Carbon Marketplace",
       overview: "Three connected apps for the wallet and both marketplaces.",
       stack: ["React Native", "Kotlin", "MetaMask"],
@@ -40,19 +50,9 @@ export const experience = {
       ],
     },
     {
-      title: "Trace-App",
-      overview: "Map-based field workflows for industrial tyre traceability.",
-      stack: ["React Native", "MMKV"],
-      points: [
-        "Built map-based field workflows using polygon-area and point-in-polygon calculations for industrial operations.",
-        "Implemented offline-first GIS storage with MMKV and E6-encoded coordinates, reducing polygon storage by up to 60%.",
-        "Contributed to QR printing, scanning, and compound mapping that handles 40,000+ QR prints and scans daily and cut manual logging by about 30%.",
-      ],
-    },
-    {
       title: "Gold Tokenisation Platform",
       overview: "KYC, payments, and a gasless crypto wallet for a UAE fintech product.",
-      stack: ["Node.js", "Ethers.js", "Turborepo"],
+      stack: ["Next.js", "Node.js", "Ethers.js", "Turborepo"],
       points: [
         "Integrated third-party KYC APIs on the backend with matching frontend verification flows, enabling compliant, real-time identity validation.",
         "Integrated payment gateway APIs with secure backend handling and frontend checkout flows for the UAE market.",
