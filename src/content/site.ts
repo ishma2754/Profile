@@ -8,14 +8,14 @@ export const site = {
   headlineRest: "with more than 2 years of experience",
   aside:
     "Six web and mobile products on React, Next.js, React Native, Node.js, and PostgreSQL. Authentication and RBAC, KYC and payment integrations, Web3 wallets, native Android modules, and compliance-driven platforms built around EU regulations.",
-  email: "ishmakhan1995@gmail.com",
+  email: "ishma2754@gmail.com",
   phone: "+91 8955223891",
   phoneHref: "tel:+918955223891",
   resume: "",
   links: {
     linkedin: "https://www.linkedin.com/in/ishma-khan-3765992a5",
     github: "https://github.com/ishma2754",
-    medium: "https://medium.com/@ishmakhan1995",
+    medium: "https://medium.com/@ishma2754",
   },
   nav: [
     { label: "Work", href: "#experience" },
